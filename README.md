@@ -5,7 +5,7 @@ This is a Kickstart/Neovim Configuration.
 
 - First **clone** this repository into ~/.config/Kickstart: `git clone https://github.com/yourworsthuwafen-beep/KickstartConf/ ~/.config/`
 
-- Second, remove the leftover README.md, `rm ~/.config/README.md`
+- Second, remove the leftover README.md, and .gitignore `rm ~/.config/README.md ~/.config/.gitignore`
 
 - Once you've done that set an alias to use ~/.config/Kickstart
 
